@@ -41,7 +41,7 @@ describe("PROJECTS", () => {
   });
 
   it("points to its public repository", () => {
-    expect(REPO_URL).toBe("https://github.com/mirkan-morgenfels-ai/depotdoktor");
+    expect(REPO_URL).toBe("https://github.com/mirkandeniz-ai/depotdoktor");
   });
 });
 
@@ -51,7 +51,7 @@ describe("navigation", () => {
     expect(NAV_LINKS.map((link) => link.external)).toEqual([false, true, true, true]);
     expect(NAV_LINKS.at(-1)?.href).toBe("https://mirkandeniz.de/projekte");
     expect(PORTFOLIO_PROJECTS_URL).toBe(`${PORTFOLIO_URL}/projekte`);
-    expect(GITHUB_PROFILE_URL).toBe("https://github.com/mirkan-morgenfels-ai");
+    expect(GITHUB_PROFILE_URL).toBe("https://github.com/mirkandeniz-ai");
   });
 
   it("leads back to the website mirkandeniz.de", () => {
@@ -71,8 +71,8 @@ describe("navigation", () => {
 
 describe("repository links", () => {
   it("builds file and folder links on main", () => {
-    expect(LICENSE_URL).toBe("https://github.com/mirkan-morgenfels-ai/depotdoktor/blob/main/LICENSE");
-    expect(repoUrl("docs/screenshots", "tree")).toBe("https://github.com/mirkan-morgenfels-ai/depotdoktor/tree/main/docs/screenshots");
+    expect(LICENSE_URL).toBe("https://github.com/mirkandeniz-ai/depotdoktor/blob/main/LICENSE");
+    expect(repoUrl("docs/screenshots", "tree")).toBe("https://github.com/mirkandeniz-ai/depotdoktor/tree/main/docs/screenshots");
     expect(repoUrl()).toBe(REPO_URL);
   });
 });

@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mirkan-morgenfels-ai/depotdoktor/actions/workflows/ci.yml"><img src="https://github.com/mirkan-morgenfels-ai/depotdoktor/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/mirkandeniz-ai/depotdoktor/actions/workflows/ci.yml"><img src="https://github.com/mirkandeniz-ai/depotdoktor/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License: MIT"></a>
 </p>
 
@@ -163,7 +163,7 @@ Die CSV-Datei wird ausschließlich im Browser gelesen und verarbeitet. Inhalte I
 Voraussetzungen: Node.js `^22.13.0`, `^24.0.0` oder `>=26.0.0`, pnpm 10 (Version über `packageManager` festgelegt, z. B. mit `corepack enable`).
 
 ```bash
-git clone https://github.com/mirkan-morgenfels-ai/depotdoktor.git
+git clone https://github.com/mirkandeniz-ai/depotdoktor.git
 cd depotdoktor
 pnpm install
 pnpm --filter web dev
@@ -275,8 +275,8 @@ Alle Projekte, Werdegang und Kontakt stehen auf [mirkandeniz.de](https://mirkand
 
 | Projekt | Worum es geht | Links |
 |---|---|---|
-| **KontoKlar** | Kategorisiert Bankumsätze aus CSV-Exporten und zeigt, wohin das Geld geht. | [Live-Demo](https://kontoklar.mirkandeniz.de/projects/kontoklar) · [Quellcode](https://github.com/mirkan-morgenfels-ai/kontoklar) |
-| **NetzRadar** | Anomalie-Erkennung in Transaktionsnetzwerken: klassische Baselines und Gradient Boosting gegen Graph Neural Networks, mit zeitlichem Split und PR-AUC. | [Live-Demo](https://netzradar.mirkandeniz.de/projects/netzradar) · [Quellcode](https://github.com/mirkan-morgenfels-ai/netzradar) |
+| **KontoKlar** | Kategorisiert Bankumsätze aus CSV-Exporten und zeigt, wohin das Geld geht. | [Live-Demo](https://kontoklar.mirkandeniz.de/projects/kontoklar) · [Quellcode](https://github.com/mirkandeniz-ai/kontoklar) |
+| **NetzRadar** | Anomalie-Erkennung in Transaktionsnetzwerken: klassische Baselines und Gradient Boosting gegen Graph Neural Networks, mit zeitlichem Split und PR-AUC. | [Live-Demo](https://netzradar.mirkandeniz.de/projects/netzradar) · [Quellcode](https://github.com/mirkandeniz-ai/netzradar) |
 
 ## Lizenz
 
