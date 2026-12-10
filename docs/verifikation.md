@@ -98,7 +98,7 @@ Behoben:
 
 Damals nicht geändert, vom Autor zu entscheiden:
 
-1. ~~**„Quelloffen“ und „auf GitHub“.**~~ Erledigt. Seit 07.10.2026 ist der Code öffentlich unter mirkan-morgenfels-ai/depotdoktor; die Seiten verlinken ihn.
+1. ~~**„Quelloffen“ und „auf GitHub“.**~~ Erledigt. Seit 07.10.2026 ist der Code öffentlich unter mirkandeniz-ai/depotdoktor; die Seiten verlinken ihn.
 2. ~~**Steuerjahr-Vorbelegung.** Der Reiter Steuer startet mit 2026, obwohl das Jahr läuft; der Kurs 31.12.2026 existiert noch nicht. Alternative: letztes abgeschlossenes Jahr oder Jahr der letzten Buchung vorbelegen. Offen (Entscheidung des Autors); seit 07.10.2026 zeigt der Reiter ohne vollständige Kurse aber kein Schein-Ergebnis mehr.~~ Entschieden am 08.10.2026: letztes abgeschlossenes Jahr mit Bestand am 31.12., sonst Jahr der letzten Depotbuchung (Abschnitt „Restliche Entscheidungen 08.10.2026“, Punkt 1).
 3. ~~**Max Drawdown nach Vollverkauf.**~~ Erledigt am 06.10.2026, Begründung und Testfälle im Abschnitt „Lückenschluss 06.10.2026“.
 4. ~~**Standardwerte im Steuerreiter.**~~ Erledigt am 07.10.2026: Kurs 01.01. und 31.12. waren mit demselben Wert vorbelegt, die Kacheln zeigten dann 0,00 €. Jetzt stammt der Kurs 01.01. nur aus dem Vorjahr; fehlt ein Kurs oder stammen beide aus derselben Buchung, zeigen die Kacheln „–“ und „Kurse eintragen“, vorbelegte Werte sind als „vorläufig (Kurs aus dem Export)“ gekennzeichnet. Einzelheiten im Abschnitt „Nachkontrolle 07.10.2026“.
@@ -127,7 +127,7 @@ Der offene `todo` ist Fall D (Bezugsgröße und Kürzungsregel bei unterjährige
 ### Texte zu Quellcode und Startseite
 
 - Damals: Startseite, Impressum, Datenschutzerklärung und Nutzungsbedingungen sagten nur, dass der Quellcode unter der MIT-Lizenz steht, ohne Link, solange das Repository nicht öffentlich war.
-- Stand 07.10.2026: Startseite, Fußzeile, Projektseite, Impressum und Nutzungsbedingungen verlinken das öffentliche Repository `mirkan-morgenfels-ai/depotdoktor`; die Kopfzeile verlinkt Start, DepotDoktor, KontoKlar und NetzRadar, aber kein Repository. Die Startseite verlinkt KontoKlar (https://kontoklar-eight.vercel.app/projects/kontoklar) und NetzRadar (https://netzradar.vercel.app/projects/netzradar) mit `rel="noopener noreferrer"` im selben Tab, dazu je Projekt das Repository. Abschnitt 6 der Datenschutzerklärung nennt KontoKlar, NetzRadar und GitHub. Die E2E-Tests in `e2e/site.spec.ts` prüfen Ziele, `rel` und das Fehlen von `target`.
+- Stand 07.10.2026: Startseite, Fußzeile, Projektseite, Impressum und Nutzungsbedingungen verlinken das öffentliche Repository `mirkandeniz-ai/depotdoktor`; die Kopfzeile verlinkt Start, DepotDoktor, KontoKlar und NetzRadar, aber kein Repository. Die Startseite verlinkt KontoKlar (https://kontoklar-eight.vercel.app/projects/kontoklar) und NetzRadar (https://netzradar.vercel.app/projects/netzradar) mit `rel="noopener noreferrer"` im selben Tab, dazu je Projekt das Repository. Abschnitt 6 der Datenschutzerklärung nennt KontoKlar, NetzRadar und GitHub. Die E2E-Tests in `e2e/site.spec.ts` prüfen Ziele, `rel` und das Fehlen von `target`.
 
 ### CI
 
@@ -715,7 +715,7 @@ Die Tabelle gibt den Stand nach der Nachbesserung wieder (Endkontrolle am 08.10.
 
 ## Framework-Migration 17.10.2026
 
-Umstellung auf die Major-Versionen, die Dependabot für NetzRadar (PR #13 in `mirkan-morgenfels-ai/netzradar`) vorgeschlagen hat. Rechenwege, Kennzahlen, Parser, Steuerlogik, Rechtstexte und Oberflächentexte sind unverändert; `apps/web/lib`, `apps/web/components`, `apps/web/e2e` und `packages/*/src` haben keine Änderung.
+Umstellung auf die Major-Versionen, die Dependabot für NetzRadar (PR #13 in `mirkandeniz-ai/netzradar`) vorgeschlagen hat. Rechenwege, Kennzahlen, Parser, Steuerlogik, Rechtstexte und Oberflächentexte sind unverändert; `apps/web/lib`, `apps/web/components`, `apps/web/e2e` und `packages/*/src` haben keine Änderung.
 
 | Paket | vorher | nachher |
 |---|---|---|

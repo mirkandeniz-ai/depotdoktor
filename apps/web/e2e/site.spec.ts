@@ -10,7 +10,7 @@ const LEGAL_PAGES = [
   { path: "/nutzungsbedingungen", heading: "Nutzungsbedingungen" },
 ];
 const LEGAL_UPDATED = "01.11.2026";
-const REPO_BASE = "https://github.com/mirkan-morgenfels-ai";
+const REPO_BASE = "https://github.com/mirkandeniz-ai";
 const DEPOTDOKTOR_REPO = `${REPO_BASE}/depotdoktor`;
 const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL?.trim() || "https://depotdoktor.mirkandeniz.de").replace(/\/+$/, "");
 const LEGACY_HOST = "depotdoktor.vercel.app";
@@ -108,7 +108,7 @@ test("footer and project page link the public repository and mirkandeniz.de", as
       "href",
       `${DEPOTDOKTOR_REPO}/blob/main/LICENSE`,
     );
-    await expect(page.getByRole("main")).toContainText("Der Quellcode ist öffentlich unter github.com/mirkan-morgenfels-ai/depotdoktor");
+    await expect(page.getByRole("main")).toContainText("Der Quellcode ist öffentlich unter github.com/mirkandeniz-ai/depotdoktor");
   }
 
   await page.goto("/datenschutz");

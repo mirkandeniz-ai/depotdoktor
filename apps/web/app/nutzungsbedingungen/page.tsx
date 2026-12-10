@@ -73,7 +73,7 @@ export default function NutzungsbedingungenPage() {
       <LegalSection title="7. Quellcode und Lizenz">
         <p>
           Der Quellcode ist öffentlich unter{" "}
-          <ExternalLink href={REPO_URL}>github.com/mirkan-morgenfels-ai/depotdoktor</ExternalLink> verfügbar (
+          <ExternalLink href={REPO_URL}>github.com/mirkandeniz-ai/depotdoktor</ExternalLink> verfügbar (
           <ExternalLink href={LICENSE_URL}>MIT-Lizenz</ExternalLink>). Die Lizenz enthält einen eigenen Haftungs- und
           Gewährleistungsausschluss, der für die Nutzung des Quellcodes gilt.
         </p>

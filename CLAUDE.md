@@ -64,8 +64,8 @@ Stand 04.11.2026: Parser, Kennzahlen, Steuermodul, Report mit PDF- und CSV-Expor
 
 ## Git und Deployment
 
-- Remote: https://github.com/mirkan-morgenfels-ai/depotdoktor, öffentlich seit 07.10.2026, Standardzweig `main`.
-- Commit-Autor „Mirkan Deniz Günkaya“ mit der GitHub-noreply-Adresse `324466065+mirkan-morgenfels-ai@users.noreply.github.com`. Ohne die noreply-Adresse blockiert Vercel das Deployment.
+- Remote: https://github.com/mirkandeniz-ai/depotdoktor (Konto bis 10.12.2026 `mirkan-morgenfels-ai`, umbenannt auf Wunsch des Autors; GitHub leitet die alten Repo-Adressen weiter, verlinkt wird nur noch der neue Name), öffentlich seit 07.10.2026, Standardzweig `main`.
+- Commit-Autor „Mirkan Deniz Günkaya“ mit der GitHub-noreply-Adresse `324466065+mirkandeniz-ai@users.noreply.github.com`. Ohne die noreply-Adresse blockiert Vercel das Deployment.
 - Commit-Stil: Conventional Commits auf Deutsch mit echten Umlauten, z. B. `feat(k1): …`, `fix(k1): …`, `test(k1): …`, `docs: …`, `ci: …`. Keine Verweise auf private Repos oder lokale Pfade in Commit-Nachrichten.
 - Feature-Branch `feat/<thema>` bzw. `fix/<thema>`, Merge nach `main` bei grüner CI. `main` ist immer deploybar. Commit und Push nur auf ausdrücklichen Wunsch.
 - Vercel: Root Directory `apps/web`, Framework Next.js, Produktions-URL https://depotdoktor.mirkandeniz.de (Domain im Vercel-Projekt, CNAME `depotdoktor` bei IONOS für mirkandeniz.de). `depotdoktor.vercel.app` und der ältere Alias `ai-project-1-web.vercel.app` bleiben als Vercel-Adressen bestehen und leiten über `next.config.ts` dauerhaft (308) auf die Subdomain weiter; Vorschau-Adressen von Vercel sind ausgenommen. Umgebungsvariablen sind nicht nötig; `NEXT_PUBLIC_SITE_URL` ist optional für `metadataBase`, Sitemap und `robots.txt` (leer bedeutet `https://depotdoktor.mirkandeniz.de`); zeigt sie auf einen der alten Hosts, entfällt dessen Weiterleitung.

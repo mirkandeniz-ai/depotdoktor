@@ -32,9 +32,9 @@ export const SITE_NAME = "DepotDoktor";
 
 export const OWNER_NAME = "Mirkan Deniz Günkaya";
 
-export const GITHUB_PROFILE_URL = "https://github.com/mirkan-morgenfels-ai";
+export const GITHUB_PROFILE_URL = "https://github.com/mirkandeniz-ai";
 
-export const REPO_URL = "https://github.com/mirkan-morgenfels-ai/depotdoktor";
+export const REPO_URL = "https://github.com/mirkandeniz-ai/depotdoktor";
 
 export const PROJECTS: readonly Project[] = [
   {
